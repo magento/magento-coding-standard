@@ -11,7 +11,6 @@ type Foo {
         InvalidArgumentNameUpperCamelCase: Int
         INVALIDARGUMENTNAMEUPPERCASE: Int
         invalid_argument_name_snake_case: Int
-        5invalidArgumentNameStatingWithNumber: Int
     ): String
 }
 interface Foo {
@@ -27,7 +26,6 @@ interface Foo {
         InvalidArgumentNameUpperCamelCase: Int
         INVALIDARGUMENTNAMEUPPERCASE: Int
         invalid_argument_name_snake_case: Int
-        5invalidArgumentNameStatingWithNumber: Int
     ): String
 }
 

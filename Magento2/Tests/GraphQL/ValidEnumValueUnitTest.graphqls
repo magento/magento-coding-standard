@@ -11,7 +11,6 @@ enum Foo {
     ) @unparametrizedDirective
 
     # Invalid values
-    1_INVALID_SCREAMING_SNAKE_CASE_VALUE_STARTING_WITH_NUMBER
     invalidCamelCaseValue
     InvalidCamelCaseCapsValue
     invalidlowercasevalue

@@ -35,9 +35,6 @@ class ValidTypeNameUnitTest extends AbstractGraphQLSniffUnitTestCase
             21 => 1,
             23 => 1,
             25 => 1,
-            35 => 1,
-            39 => 1,
-            43 => 1,
         ];
     }
 

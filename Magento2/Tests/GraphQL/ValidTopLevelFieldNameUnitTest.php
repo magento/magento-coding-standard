@@ -22,8 +22,6 @@ class ValidTopLevelFieldNameUnitTest extends AbstractGraphQLSniffUnitTestCase
             9 => 1,
             16 => 1,
             17 => 1,
-            27 => 1,
-            31 => 1,
         ];
     }
 

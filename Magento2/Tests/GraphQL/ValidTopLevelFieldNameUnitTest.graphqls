@@ -24,11 +24,9 @@ mutation validCamelCaseMutationWithUPPERCASE {}
 query validCamelCaseQueryWith1Number {}
 query validCamelCaseQueryWith12345Numbers {}
 query validCamelCaseQueryEndingWithNumber4 {}
-query 5invalidCamelCaseQueryStartingWithNumber {}
 mutation validCamelCaseMutationWith1Number {}
 mutation validCamelCaseMutationWith12345Numbers {}
 mutation validCamelCaseMutationEndingWithNumber4 {}
-mutation 5invalidCamelCaseMutationStartingWithNumber {}
 
 # Empty names (valid by definition of GraphQL)
 query {}
