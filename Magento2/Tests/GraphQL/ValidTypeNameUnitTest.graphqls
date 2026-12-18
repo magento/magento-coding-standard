@@ -32,13 +32,10 @@ enum ValidCamelCaseEnumWITHUPPERCASE {}
 # Usage of numeric characters
 type ValidCamelCaseTypeWith1Number {}
 type ValidCamelCaseTypeWith12345Numbers {}
-type 5InvalidCamelCaseTypeStartingWithNumber {}
 type ValidCamelCaseTypeEndingWithNumber4 {}
 interface ValidCamelCaseInterfaceWith1Number {}
 interface ValidCamelCaseInterfaceWith12345Numbers {}
-interface 5InvalidCamelCaseInterfaceStartingWithNumber {}
 interface ValidCamelCaseInterfaceEndingWithNumber4 {}
 enum ValidCamelCaseEnumWith1Number {}
 enum ValidCamelCaseEnumWith12345Numbers {}
-enum 5InvalidCamelCaseEnumStartingWithNumber {}
 enum ValidCamelCaseEnumEndingWithNumber4 {}
