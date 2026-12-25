@@ -113,7 +113,7 @@ class ClassPropertyPHPDocFormattingSniff extends AbstractVariableSniff
             return;
         }
 
-        // Check if class has already have meaningful description after @var tag
+        // Check if class already has meaningful description after @var tag
         $shortDescriptionAfterVarPosition = $phpcsFile->findNext(
             T_DOC_COMMENT_STRING,
             $varAnnotationPosition + 4,
@@ -147,7 +147,7 @@ class ClassPropertyPHPDocFormattingSniff extends AbstractVariableSniff
     }
 
     /**
-     * Check if class has already have meaningful description before var tag
+     * Check if class already has meaningful description before var tag
      *
      * @param File $phpcsFile
      * @param int $propertyNamePosition

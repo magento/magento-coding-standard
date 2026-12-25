@@ -253,7 +253,7 @@ class Variable extends AbstractTokenizer
     }
 
     /**
-     * Retrun true if current char is opening boundary for an array
+     * Return true if current char is opening boundary for an array
      *
      * @return bool
      */
