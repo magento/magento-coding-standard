@@ -10,7 +10,7 @@ use GraphQL\Language\AST\DocumentNode;
 use PHP_CodeSniffer\Files\File;
 
 /**
- * Detects argument names that are not specified in <kbd>cameCase</kbd>.
+ * Detects argument names that are not specified in <kbd>camelCase</kbd>.
  */
 class ValidArgumentNameSniff extends AbstractGraphQLSniff
 {

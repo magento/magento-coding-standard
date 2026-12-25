@@ -8,7 +8,7 @@ namespace Magento2\Sniffs\GraphQL;
 use PHP_CodeSniffer\Files\File;
 
 /**
- * Detects top level field names that are not specified in <kbd>cameCase</kbd>.
+ * Detects top level field names that are not specified in <kbd>camelCase</kbd>.
  */
 class ValidTopLevelFieldNameSniff extends AbstractGraphQLSniff
 {
